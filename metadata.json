@@ -1,0 +1,5 @@
+{
+  "name": "QR & Barcode Scanner Test App",
+  "description": "A lightweight, fast, and easy-to-use QR and barcode scanner with history, generation, and sharing features.",
+  "requestFramePermissions": ["camera"]
+}
